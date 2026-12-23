@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://musaaedco.github.io/tfasyl-cleaning-mdakhn-mtaam/sitemap.xml
